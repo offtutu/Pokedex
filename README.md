@@ -1,6 +1,6 @@
 # Pokedex
 
-Projeto de estudo feito com HTML, CSS e JavaScript consumindo a [PokeAPI](https://pokeapi.co/).
+Projeto de estudo feito com HTML, CSS e JavaScript usando a [PokeAPI](https://pokeapi.co/).
 
 A ideia deste projeto foi praticar:
 
